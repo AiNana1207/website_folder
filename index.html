@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA | 次世代デジタルソリューション</title>
+  <meta name="description" content="NOVAは革新的なデジタル体験を提供するモダンソリューションです。デザインとテクノロジーの融合で、ビジネスを次のステージへ。">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Background Glows -->
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+  <div class="bg-glow glow-3"></div>
+
+  <!-- Header / Navigation -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-cube"></i></span>
+        <span class="logo-text">NOVA<span class="dot">.</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">ホーム</a></li>
+          <li><a href="#features" class="nav-link">特徴</a></li>
+          <li><a href="#services" class="nav-link">サービス</a></li>
+          <li><a href="#about" class="nav-link">私たちについて</a></li>
+          <li><a href="#contact" class="nav-link">お問い合わせ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary">無料相談はこちら</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="メニュー開閉">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="badge">
+          <span class="badge-dot"></span>
+          <span>Next-Gen Web Experience</span>
+        </div>
+        <h1 class="hero-title">
+          アイデアを最先端の<br>
+          <span class="gradient-text">デジタル体験</span>へ
+        </h1>
+        <p class="hero-description">
+          NOVAは最高峰のデザインと最新のWebテクノロジーを融合し、美しく、スピーディーで、成果の出るホームページをクリエイトします。
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary btn-lg">
+            今すぐスタート <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#services" class="btn btn-secondary btn-lg">
+            <i class="fa-solid fa-circle-play"></i> サービスを見る
+          </a>
+        </div>
+        <div class="hero-stats-mini">
+          <div class="mini-stat">
+            <span class="num">99.8%</span>
+            <span class="lbl">顧客満足度</span>
+          </div>
+          <div class="mini-stat">
+            <span class="num">250+</span>
+            <span class="lbl">制作実績</span>
+          </div>
+          <div class="mini-stat">
+            <span class="num">24/7</span>
+            <span class="lbl">サポート体制</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="glass-card hero-card">
+          <div class="card-header-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="bar-title">nova-dashboard.app</span>
+          </div>
+          <div class="card-body">
+            <div class="visual-badge">
+              <i class="fa-solid fa-chart-line"></i> Performance Boosted +145%
+            </div>
+            <div class="chart-mock">
+              <div class="bar bar-1"></div>
+              <div class="bar bar-2"></div>
+              <div class="bar bar-3"></div>
+              <div class="bar bar-4"></div>
+              <div class="bar bar-5"></div>
+            </div>
+            <div class="card-widgets">
+              <div class="widget">
+                <i class="fa-solid fa-bolt"></i>
+                <div>
+                  <h4>超高速レスポンス</h4>
+                  <p>PageSpeed Score 100</p>
+                </div>
+              </div>
+              <div class="widget">
+                <i class="fa-solid fa-shield-halved"></i>
+                <div>
+                  <h4>高セキュリティ</h4>
+                  <p>SSL & 暗号化標準装備</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">WHY CHOOSE US</span>
+        <h2 class="section-title">選ばれる<span class="gradient-text">3つの理由</span></h2>
+        <p class="section-desc">妥協のないクオリティと先進的なアプローチで圧倒的な価値を生み出します。</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card glass-card">
+          <div class="feature-icon icon-purple">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+          </div>
+          <h3>洗練されたUI/UXデザイン</h3>
+          <p>ユーザーの心を掴む美しいデザインと、ストレスのないスムーズな操作性を両立させたWeb体験を提供します。</p>
+        </div>
+
+        <div class="feature-card glass-card">
+          <div class="feature-icon icon-blue">
+            <i class="fa-solid fa-gauge-high"></i>
+          </div>
+          <h3>圧倒的な表示スピード</h3>
+          <p>無駄のないクリーンなコーディングで読み込み速度を最小限にし、SEO効果とユーザー滞在率を最大化します。</p>
+        </div>
+
+        <div class="feature-card glass-card">
+          <div class="feature-icon icon-pink">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+          </div>
+          <h3>完全モバイル最適化</h3>
+          <p>スマートフォン、タブレット、PCのどの端末から閲覧しても、最適なレイアウトで洗練された美しさを保ちます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">OUR SERVICES</span>
+        <h2 class="section-title">提供する<span class="gradient-text">ソリューション</span></h2>
+        <p class="section-desc">目的や規模に合わせて最適なデジタルソリューションをワンストップでご提供します。</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-box glass-card">
+          <div class="service-number">01</div>
+          <h3>Webサイト・LP制作</h3>
+          <p>ブランド価値を高めるコーポレートサイトや、コンバージョンを高める専用ランディングページの制作。</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> レスポンシブWebデザイン</li>
+            <li><i class="fa-solid fa-check"></i> レティナ対応グラフィック</li>
+            <li><i class="fa-solid fa-check"></i> CMS（管理画面）構築</li>
+          </ul>
+        </div>
+
+        <div class="service-box glass-card">
+          <div class="service-number">02</div>
+          <h3>Webアプリケーション開発</h3>
+          <p>直感的で洗練されたユーザーインターフェースを備えた高品質なWebアプリの企画・開発。</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> モダンJSフレームワーク運用</li>
+            <li><i class="fa-solid fa-check"></i> 高速API連携</li>
+            <li><i class="fa-solid fa-check"></i> 高度なセキュリティ設計</li>
+          </ul>
+        </div>
+
+        <div class="service-box glass-card">
+          <div class="service-number">03</div>
+          <h3>SEO・ブランディング支援</h3>
+          <p>検索エンジン最適化（SEO）およびデジタルブランディング戦略で、ターゲット顧客へ確実にリーチ。</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> キーワード最適化</li>
+            <li><i class="fa-solid fa-check"></i> アクセス解析・レポート</li>
+            <li><i class="fa-solid fa-check"></i> SNS・UI連携構築</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / CTA Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="glass-card cta-banner">
+        <div class="cta-content">
+          <h2>あなたのビジネスのデジタル化を、<br>次のステージへ進めませんか？</h2>
+          <p>まずはお気軽にご相談ください。専門のスタッフが最適なプランをご提案いたします。</p>
+        </div>
+        <div class="cta-action">
+          <a href="#contact" class="btn btn-primary btn-lg">無料相談を申し込む</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">CONTACT US</span>
+        <h2 class="section-title">お問い合わせ</h2>
+        <p class="section-desc">ホームページ制作のご依頼、ご質問・お見積りなどお気軽にお送りください。</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-info glass-card">
+          <h3>Contact Details</h3>
+          <p>メッセージを確認次第、担当者より24時間以内にご返信いたします。</p>
+          
+          <div class="info-items">
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <span class="label">メールアドレス</span>
+                <span class="val">info@nova-digital.example.com</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <span class="label">お電話番号</span>
+                <span class="val">03-1234-5678</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <span class="label">所在地</span>
+                <span class="val">東京都渋谷区神宮前 1-2-3 NOVAビル</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card" id="contact-form">
+          <div class="form-group">
+            <label for="name">お名前 <span class="required">*</span></label>
+            <input type="text" id="name" name="name" placeholder="山田 太郎" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">メールアドレス <span class="required">*</span></label>
+            <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">お問い合わせ件名</label>
+            <input type="text" id="subject" name="subject" placeholder="ホームページ制作のご相談">
+          </div>
+
+          <div class="form-group">
+            <label for="message">メッセージ本文 <span class="required">*</span></label>
+            <textarea id="message" name="message" rows="5" placeholder="ご要望やご質問をご記入ください..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+            <span>送信する</span> <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          
+          <div class="form-feedback" id="form-feedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-icon"><i class="fa-solid fa-cube"></i></span>
+          <span class="logo-text">NOVA<span class="dot">.</span></span>
+        </a>
+        <p>最先端のWebデザインとテクノロジーで、ビジネスの新しい可能性を開きます。</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>クイックリンク</h4>
+        <ul>
+          <li><a href="#hero">ホーム</a></li>
+          <li><a href="#features">特徴</a></li>
+          <li><a href="#services">サービス</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4>ソーシャルメディア</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom text-center">
+      <div class="container">
+        <p>&copy; 2026 NOVA Digital Solutions. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
