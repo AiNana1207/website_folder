@@ -7,8 +7,8 @@
   --font-family: 'Plus Jakarta Sans', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
   
   /* Color Palette - Light Theme */
-  --bg-dark: #f0f4ff;
-  --bg-card: rgba(255, 255, 255, 0.75);
+  --bg-dark: #f9fafe;
+  --bg-card: rgba(255, 255, 255, 0.92);
   --bg-card-border: rgba(100, 100, 180, 0.15);
   
   --primary-accent: #7c3aed;
@@ -769,7 +769,7 @@ ul {
 
 /* --- Footer --- */
 .footer {
-  background: #e8edfb;
+  background: #eef1fa;
   border-top: 1px solid var(--bg-card-border);
   padding-top: 4rem;
 }
